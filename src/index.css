@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-pastel-50 text-gray-700 font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .scrollbar-pink {
+    scrollbar-width: thin;
+    scrollbar-color: #F8C8DC transparent;
+  }
+  .scrollbar-pink::-webkit-scrollbar {
+    width: 8px;
+  }
+  .scrollbar-pink::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-pink::-webkit-scrollbar-thumb {
+    background-color: #F8C8DC;
+    border-radius: 9999px;
+  }
+  .scrollbar-pink::-webkit-scrollbar-thumb:hover {
+    background-color: #F4A7C0;
+  }
+}
